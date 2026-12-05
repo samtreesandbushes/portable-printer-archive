@@ -19,15 +19,15 @@ I also explore it with students through printer hacks and a yearly publication m
 <img src="docs/colorgraph.jpg" width="48%"> <img src="docs/happy-rainbow-printer.jpg" width="48%">
 <img src="docs/the-big-press.jpg" width="48%"> <img src="docs/rubbing-device.jpg" width="48%">
 
-## Building printers with students
+## Open Source Portable Printers (2021)
 
 <img src="docs/student-laser-cut-printer.jpg" width="80%">
 
-A laser-cut printer made in a student workshop. Design files for this and other student-made printers will be added here.
+A laser-cut printer from *Open Source Portable Printers*, a student research project funded by the RANNÍS Student Innovation Fund (Nýsköpunarsjóður námsmanna) in 2021 and supervised by Sam Rees. Three students designed and built printers that can be recreated in makerspaces and fab labs. Design files and full credits will be added here.
 
 ## Coming later
 
-- Design files for the printers students have built (laser-cut and 3D-printed)
+- Design files from *Open Source Portable Printers* (laser-cut and 3D-printed)
 - The full archive: each machine photographed with its maker, date and how it works
 - Recipes for inks and print beds, and notes on bringing old machines back into use
 
