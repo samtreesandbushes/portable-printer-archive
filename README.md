@@ -29,7 +29,7 @@ More photos of the hectographs, mimeographs and Print Gocco machines are in the 
 
 <img src="docs/student-laser-cut-printer.jpg" width="80%">
 
-A laser-cut printer from *Open Source Portable Printers*, a student research project funded by the RANNÍS Student Innovation Fund (Nýsköpunarsjóður námsmanna) in 2021 and directed by Sam Rees, with three students. Design files and full credits will be added here.
+A laser-cut printer from *Open Source Portable Printers*, a student research project funded by the RANNÍS Student Innovation Fund (Nýsköpunarsjóður námsmanna) in 2021 and directed by Sam Rees. Two students designed and built printers that can be recreated in makerspaces and fab labs. Design files will be added here.
 
 ## Coming later
 
@@ -41,4 +41,3 @@ A laser-cut printer from *Open Source Portable Printers*, a student research pro
 - Text and layout by Sam Rees. Photographs of the machines in the book by Alexander Jean de Fontenay (Alexander Jean Le Sage de Fontenay), taken for Sam Rees during *Open Source Portable Printers*.
 - The photographs and the book are not openly licensed: please ask before reproducing them.
 - The machines' packaging, manuals and printed instructions shown in the photos belong to their original makers and publishers. Historic articles reproduced in the book (for example Glenn A. Wagner's hectograph article and *Mackenzie's Five Thousand Receipts*, 1829) are credited where they appear.
-- The students will be credited when the design files are added.
