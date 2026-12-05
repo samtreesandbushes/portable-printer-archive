@@ -18,6 +18,12 @@ I also explore it with students through printer hacks and a yearly publication m
 
 More photos of the hectographs, mimeographs and Print Gocco machines are in the [Portable printer archive](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/) collection on my portfolio site.
 
+## In use: Traktorinn Records
+
+<a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/mustmerlchmore/traktorinn-records/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/63_horpma0.jpg" width="24%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/mustmerlchmore/traktorinn-records/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/63_horpma2.jpg" width="24%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/mustmerlchmore/traktorinn-records/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/63_olterta3.jpg" width="24%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/mustmerlchmore/traktorinn-records/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/63_larvidur.jpg" width="24%"></a>
+
+CD covers for [Traktorinn Records](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/mustmerlchmore/traktorinn-records/), printed with the mimeographs from the archive as part of Sláturtíð at Árbæjarsafn.
+
 ## The book (draft)
 
 [**portable-printers-draft.pdf**](portable-printers-draft.pdf) is a work-in-progress layout of a book about the archive, with chapters on silkscreen, hectographs and spirit duplicators, mimeographs, letterpress, stamp kits, harmonographs and spirographs, pantographs, rubbing devices, and further resources.
