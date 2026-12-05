@@ -22,11 +22,23 @@ I also explore it with students through printer hacks and a yearly publication m
 
 More photos of the hectographs, mimeographs and Print Gocco machines are in the [Portable printer archive](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/) collection on my portfolio site.
 
-## In use: Traktorinn Records
+## In use: record covers
+
+### Traktorinn Records (Iceland)
 
 <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/mustmerlchmore/traktorinn-records/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/63_horpma0.jpg" width="24%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/mustmerlchmore/traktorinn-records/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/63_horpma2.jpg" width="24%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/mustmerlchmore/traktorinn-records/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/63_olterta3.jpg" width="24%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/mustmerlchmore/traktorinn-records/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/63_larvidur.jpg" width="24%"></a>
 
 CD covers for [Traktorinn Records](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/mustmerlchmore/traktorinn-records/), printed with the mimeographs from the archive as part of Sláturtíð at Árbæjarsafn.
+
+<img src="https://raw.githubusercontent.com/samtreesandbushes/basiljs/main/docs/traktorinn-sinfonia.jpg" width="48%">
+
+The sleeve of Guðmundur Steinn Gunnarsson's *Sinfónía* LP on Traktorinn, printed with a mimeograph.
+
+### Carrier Records (USA)
+
+<img src="https://raw.githubusercontent.com/samtreesandbushes/basiljs/main/docs/covers/stifluhringurinn-cd-02.jpg" width="32%"> <img src="https://raw.githubusercontent.com/samtreesandbushes/basiljs/main/docs/covers/stifluhringurinn-lp-11.jpg" width="32%"> <img src="https://raw.githubusercontent.com/samtreesandbushes/basiljs/main/docs/covers/stifluhringurinn-lp-01.jpg" width="32%">
+
+Hand-made, one-of-a-kind CD and LP sleeves for Guðmundur Steinn Gunnarsson's *Stífluhringurinn* (with Caput Ensemble, [Carrier Records, 2024](https://gudmundursteinn.net/?p=4976)), printed with stencil duplicators and spray paint. More photos are in the [basiljs](https://github.com/samtreesandbushes/basiljs) repository.
 
 ## The book (draft)
 
