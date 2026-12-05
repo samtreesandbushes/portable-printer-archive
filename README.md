@@ -22,6 +22,14 @@ I also explore it with students through printer hacks and a yearly publication m
 
 More photos of the hectographs, mimeographs and Print Gocco machines are in the [Portable printer archive](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/) collection on my portfolio site.
 
+## Printer Wonderland (2019)
+
+<img src="docs/printer-wonderland-eyglo-hardardottir.jpg" width="80%">
+
+*Prints by Eygló Harðardóttir, made with the mimeographs.*
+
+*Printer Wonderland* at Harbinger Gallery was an in-gallery installation and publishing house that brought in local artists from Reykjavík to work with the printers. The archive was also presented at SLÁTURfest (2019).
+
 ## In use: record covers
 
 ### Traktorinn Records (Iceland)
