@@ -56,7 +56,7 @@ The cover of Guðmundur Steinn Gunnarsson's *Sinfónía* CD on Traktorinn, print
 
 <img src="https://raw.githubusercontent.com/samtreesandbushes/generative-graphic-design/main/docs/covers/stifluhringurinn-cd-02.jpg" width="32%"> <img src="https://raw.githubusercontent.com/samtreesandbushes/generative-graphic-design/main/docs/covers/stifluhringurinn-lp-11.jpg" width="32%"> <img src="https://raw.githubusercontent.com/samtreesandbushes/generative-graphic-design/main/docs/covers/stifluhringurinn-lp-02.jpg" width="32%">
 
-Hand-made, one-of-a-kind CD and LP sleeves for Guðmundur Steinn Gunnarsson's *Stífluhringurinn* (with Caput Ensemble, [Carrier Records, 2024](https://gudmundursteinn.net/?p=4976)), printed with stencil duplicators and spray paint. More photos are in the [Generative Graphic Design](https://github.com/samtreesandbushes/generative-graphic-design) repository.
+Hand-made, one-of-a-kind CD and LP sleeves for Guðmundur Steinn Gunnarsson's *Stífluhringurinn* (with Caput Ensemble, [Carrier Records, 2024](https://gudmundursteinn.net/?p=4976)), printed with stencil duplicators and spray paint: mainly a mimeograph for the CDs and a hacked Duplo for the LPs. Some older CD covers were made with stamp sets, and another with a drawing machine. More photos are in the [Generative Graphic Design](https://github.com/samtreesandbushes/generative-graphic-design) repository.
 
 ## The book (draft)
 
