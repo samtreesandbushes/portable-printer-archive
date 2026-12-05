@@ -32,13 +32,13 @@ CD covers for [Traktorinn Records](https://www.ififoundafrozentimewarpidputitint
 
 <img src="https://raw.githubusercontent.com/samtreesandbushes/basiljs/main/docs/traktorinn-sinfonia.jpg" width="48%">
 
-The sleeve of Guðmundur Steinn Gunnarsson's *Sinfónía* LP on Traktorinn, printed with a mimeograph.
+The sleeve of Guðmundur Steinn Gunnarsson's *Sinfónía* LP on Traktorinn, printed with a hacked Duplo.
 
 ### Carrier Records (USA)
 
 <img src="https://raw.githubusercontent.com/samtreesandbushes/basiljs/main/docs/covers/stifluhringurinn-cd-02.jpg" width="32%"> <img src="https://raw.githubusercontent.com/samtreesandbushes/basiljs/main/docs/covers/stifluhringurinn-lp-11.jpg" width="32%"> <img src="https://raw.githubusercontent.com/samtreesandbushes/basiljs/main/docs/covers/stifluhringurinn-lp-01.jpg" width="32%">
 
-Hand-made, one-of-a-kind CD and LP sleeves for Guðmundur Steinn Gunnarsson's *Stífluhringurinn* (with Caput Ensemble, [Carrier Records, 2024](https://gudmundursteinn.net/?p=4976)), printed with stencil duplicators and spray paint. More photos are in the [basiljs](https://github.com/samtreesandbushes/basiljs) repository.
+Hand-made, one-of-a-kind CD and LP sleeves for Guðmundur Steinn Gunnarsson's *Stífluhringurinn* (with Caput Ensemble, [Carrier Records, 2024](https://gudmundursteinn.net/?p=4976)), printed with stencil duplicators and spray paint; the LP sleeves with a hacked Duplo. More photos are in the [basiljs](https://github.com/samtreesandbushes/basiljs) repository.
 
 ## The book (draft)
 
