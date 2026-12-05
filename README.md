@@ -28,7 +28,7 @@ More photos of the hectographs, mimeographs and Print Gocco machines are in the 
 
 *Prints by Eygló Harðardóttir, made with the mimeographs.*
 
-[*Printer Wonderland*](https://www.facebook.com/events/harbinger/printer-wonderland/312973769557712/) at Harbinger Gallery was an in-gallery installation and publishing house that brought in local artists from Reykjavík to work with the printers. Printers from the archive, including pantograph, mimeograph, hectograph and Print Gocco, were used on site to print an anthology of Icelandic artists working with drawing, launched at the opening. Halla from Harbinger made it all happen and printed the publication with me.
+[*Printer Wonderland*](https://www.facebook.com/events/harbinger/printer-wonderland/312973769557712/) at Harbinger Gallery was an in-gallery installation and publishing house that brought in local artists from Reykjavík to work with the printers. Printers from the archive, including pantograph, mimeograph, hectograph and Print Gocco, were used on site to print an anthology of Icelandic artists working with drawing, launched at the opening. Halla Kristín Hannesdóttir from Harbinger made it all happen and printed the publication with me.
 
 Artists in the publication: Arnar Ásgeirsson, Baldvin Einarsson, Búi Bjarmar Aðalsteinsson, Elin Edda Þorsteinsdóttir, Eygló Harðardóttir, Guðlaug Mía Eyþórsdóttir and Hesti Kúl.
 
