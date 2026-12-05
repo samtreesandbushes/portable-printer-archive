@@ -16,7 +16,7 @@ I also explore it with students through printer hacks and a yearly publication m
 
 ▶ [Sam Rees in Kastljós](https://www.youtube.com/watch?v=b40uAg_RmZI) (RÚV), on the DIY print collection and methods.
 
-## On my portfolio site
+## Teaching with students
 
 <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/64_hectomimeogocco-2.jpg" width="24%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/64_hectomimeogocco-4.jpg" width="24%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/64_hectomimeogocco-9.jpg" width="24%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/64_hectomimeogocco-7.jpg" width="24%"></a>
 
