@@ -4,7 +4,7 @@
 
 <img src="docs/cover.jpg" width="100%">
 
-The Portable Printer Archive is my collection of 50–70 portable printers, duplicators and drawing machines: hectographs, stencil duplicators, spirit duplicators, Print Gocco, toy printers, pantographs, harmonographs, rubbing devices and stamp sets. It looks back at the history of DIY and portable print, and asks whether older ways of printing at home open up new possibilities today.
+The Portable Printer Archive is my research archive of over 50 portable printers, duplicators and drawing machines: hectographs, stencil duplicators, spirit duplicators, Print Gocco, toy printers, pantographs, harmonographs, rubbing devices and stamp sets. It looks back at the history of DIY and portable print, and asks whether older ways of printing at home open up new possibilities today.
 
 The project came partly from frustration with domestic printers: dull colour, high running costs, and processes that are hidden away inside the machine. Older methods let people print vivid colour at home cheaply, but many are forgotten and their supplies discontinued. The archive tries to recover that knowledge, and looks for simple print mechanics that could be rebuilt in makerspaces and fab labs with laser cutters and 3D printers. The toy versions are especially useful here, because they often boil a complicated mechanism down to a few plastic parts.
 
