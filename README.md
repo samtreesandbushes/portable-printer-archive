@@ -12,6 +12,12 @@ I also explore it with students through printer hacks and a yearly publication m
 
 ▶ **On TV:** [Sam Rees in Kastljós](https://www.youtube.com/watch?v=b40uAg_RmZI) (RÚV), on the DIY print collection and methods.
 
+## On my portfolio site
+
+<a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/64_hectomimeogocco-2.jpg" width="24%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/64_hectomimeogocco-4.jpg" width="24%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/64_hectomimeogocco-9.jpg" width="24%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/64_hectomimeogocco-7.jpg" width="24%"></a>
+
+More photos of the hectographs, mimeographs and Print Gocco machines are in the [Portable printer archive](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/) collection on my portfolio site.
+
 ## The book (draft)
 
 [**portable-printers-draft.pdf**](portable-printers-draft.pdf) is a work-in-progress layout of a book about the archive, with chapters on silkscreen, hectographs and spirit duplicators, mimeographs, letterpress, stamp kits, harmonographs and spirographs, pantographs, rubbing devices, and further resources. Several chapters still have placeholder text.
