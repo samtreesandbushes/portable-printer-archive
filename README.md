@@ -39,6 +39,7 @@ A laser-cut printer from *Open Source Portable Printers*, a student research pro
 
 ## Credits and licence
 
-- Text, photographs and layout by Sam Rees, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), unless noted otherwise.
-- The machines' packaging, manuals and printed instructions shown in the photos belong to their original makers and publishers. Historic articles reproduced in the book (for example Glenn A. Wagner's hectograph article and *Mackenzie's Five Thousand Receipts*, 1829) are credited where they appear and are not covered by this licence.
-- Student-made printers belong to the students who made them and are not covered by this licence. They will be credited as each student wishes, with their permission, when the files are added.
+- Text and layout by Sam Rees. Photographs of the archive were taken for Sam Rees by Alexander, one of the students on *Open Source Portable Printers* (full credit to follow).
+- The photographs and the book are not openly licensed: please ask before reproducing them.
+- The machines' packaging, manuals and printed instructions shown in the photos belong to their original makers and publishers. Historic articles reproduced in the book (for example Glenn A. Wagner's hectograph article and *Mackenzie's Five Thousand Receipts*, 1829) are credited where they appear.
+- Student-made printers belong to the students who made them. They will be credited as each student wishes, with their permission, when the files are added.
