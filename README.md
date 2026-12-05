@@ -32,7 +32,7 @@ CD covers for [Traktorinn Records](https://www.ififoundafrozentimewarpidputitint
 
 <img src="https://raw.githubusercontent.com/samtreesandbushes/basiljs/main/docs/traktorinn-sinfonia.jpg" width="48%">
 
-The sleeve of Guðmundur Steinn Gunnarsson's *Sinfónía* LP on Traktorinn, printed with a hacked Duplo.
+The cover of Guðmundur Steinn Gunnarsson's *Sinfónía* CD on Traktorinn, printed with a mimeograph.
 
 ### Carrier Records (USA)
 
