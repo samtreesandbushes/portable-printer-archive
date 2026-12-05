@@ -39,12 +39,7 @@ CD covers for [Traktorinn Records](https://www.ififoundafrozentimewarpidputitint
 
 <img src="docs/student-laser-cut-printer.jpg" width="80%">
 
-A laser-cut printer from *Open Source Portable Printers*, a student research project funded by the RANNÍS Student Innovation Fund (Nýsköpunarsjóður námsmanna) in 2021 and directed by Sam Rees. Two students designed and built printers that can be recreated in makerspaces and fab labs. Design files will be added here.
-
-## Coming later
-
-- Design files the students made
-- More of the archive
+A laser-cut printer from *Open Source Portable Printers*, a student research project funded by the RANNÍS Student Innovation Fund (Nýsköpunarsjóður námsmanna) in 2021 and directed by Sam Rees. Two students designed and built printers that can be recreated in makerspaces and fab labs.
 
 ## Credits and licence
 
