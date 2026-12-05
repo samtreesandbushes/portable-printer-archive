@@ -10,7 +10,11 @@ The project came partly from frustration with domestic printers: dull colour, hi
 
 I also explore it with students through printer hacks and a yearly publication made in the course I lead at the Iceland University of the Arts.
 
-▶ **On TV:** [Sam Rees in Kastljós](https://www.youtube.com/watch?v=b40uAg_RmZI) (RÚV), on the DIY print collection and methods.
+## On TV
+
+<a href="https://www.youtube.com/watch?v=b40uAg_RmZI"><img src="https://img.youtube.com/vi/b40uAg_RmZI/hqdefault.jpg" width="60%" alt="Sam Rees in Kastljós"></a>
+
+▶ [Sam Rees in Kastljós](https://www.youtube.com/watch?v=b40uAg_RmZI) (RÚV), on the DIY print collection and methods.
 
 ## On my portfolio site
 
