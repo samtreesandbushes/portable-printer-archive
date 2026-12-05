@@ -29,17 +29,16 @@ More photos of the hectographs, mimeographs and Print Gocco machines are in the 
 
 <img src="docs/student-laser-cut-printer.jpg" width="80%">
 
-A laser-cut printer from *Open Source Portable Printers*, a student research project funded by the RANNÍS Student Innovation Fund (Nýsköpunarsjóður námsmanna) in 2021 and supervised by Sam Rees. Three students designed and built printers that can be recreated in makerspaces and fab labs. Design files and full credits will be added here.
+A laser-cut printer from *Open Source Portable Printers*, a student research project funded by the RANNÍS Student Innovation Fund (Nýsköpunarsjóður námsmanna) in 2021 and supervised by Sam Rees., with three students. Design files and full credits will be added here.
 
 ## Coming later
 
-- Design files from *Open Source Portable Printers* (laser-cut and 3D-printed)
-- The full archive: each machine photographed with its maker, date and how it works
-- Recipes for inks and print beds, and notes on bringing old machines back into use
+- Design files the students made
+- More of the archive
 
 ## Credits and licence
 
-- Text and layout by Sam Rees. Photographs of the archive by Alexander Jean de Fontenay (Alexander Jean Le Sage de Fontenay), taken for Sam Rees during *Open Source Portable Printers*.
+- Text and layout by Sam Rees. Photographs of the machines in the book by Alexander Jean de Fontenay (Alexander Jean Le Sage de Fontenay), taken for Sam Rees during *Open Source Portable Printers*.
 - The photographs and the book are not openly licensed: please ask before reproducing them.
 - The machines' packaging, manuals and printed instructions shown in the photos belong to their original makers and publishers. Historic articles reproduced in the book (for example Glenn A. Wagner's hectograph article and *Mackenzie's Five Thousand Receipts*, 1829) are credited where they appear.
-- Student-made printers belong to the students who made them. They will be credited as each student wishes, with their permission, when the files are added.
+- The students will be credited when the design files are added.
