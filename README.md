@@ -29,7 +29,7 @@ More photos of the hectographs, mimeographs and Print Gocco machines are in the 
 
 <img src="docs/student-laser-cut-printer.jpg" width="80%">
 
-A laser-cut printer from *Open Source Portable Printers*, a student research project funded by the RANNÍS Student Innovation Fund (Nýsköpunarsjóður námsmanna) in 2021 and supervised by Sam Rees., with three students. Design files and full credits will be added here.
+A laser-cut printer from *Open Source Portable Printers*, a student research project funded by the RANNÍS Student Innovation Fund (Nýsköpunarsjóður námsmanna) in 2021 and directed by Sam Rees., with three students. Design files and full credits will be added here.
 
 ## Coming later
 
