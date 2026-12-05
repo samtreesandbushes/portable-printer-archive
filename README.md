@@ -22,7 +22,7 @@ I also explore it with students through printer hacks and a yearly publication m
 
 More photos of the hectographs, mimeographs and Print Gocco machines are in the [Portable printer archive](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/collections/portable-printers/) collection on my portfolio site.
 
-## Printer Wonderland (2019)
+## Printer Wonderland (2018)
 
 <img src="docs/printer-wonderland-eyglo-hardardottir.jpg" width="80%">
 
