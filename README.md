@@ -10,6 +10,8 @@ The project came partly from frustration with domestic printers: dull colour, hi
 
 I also explore it with students through printer hacks and a yearly publication made in the course I lead at the Iceland University of the Arts.
 
+▶ **On TV:** [Sam Rees in Kastljós](https://www.youtube.com/watch?v=b40uAg_RmZI) (RÚV), on the DIY print collection and methods.
+
 ## The book (draft)
 
 [**portable-printers-draft.pdf**](portable-printers-draft.pdf) is a work-in-progress layout of a book about the archive, with chapters on silkscreen, hectographs and spirit duplicators, mimeographs, letterpress, stamp kits, harmonographs and spirographs, pantographs, rubbing devices, and further resources. Several chapters still have placeholder text.
