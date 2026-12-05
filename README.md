@@ -20,7 +20,7 @@ More photos of the hectographs, mimeographs and Print Gocco machines are in the 
 
 ## The book (draft)
 
-[**portable-printers-draft.pdf**](portable-printers-draft.pdf) is a work-in-progress layout of a book about the archive, with chapters on silkscreen, hectographs and spirit duplicators, mimeographs, letterpress, stamp kits, harmonographs and spirographs, pantographs, rubbing devices, and further resources. Several chapters still have placeholder text.
+[**portable-printers-draft.pdf**](portable-printers-draft.pdf) is a work-in-progress layout of a book about the archive, with chapters on silkscreen, hectographs and spirit duplicators, mimeographs, letterpress, stamp kits, harmonographs and spirographs, pantographs, rubbing devices, and further resources.
 
 <img src="docs/colorgraph.jpg" width="48%"> <img src="docs/happy-rainbow-printer.jpg" width="48%">
 <img src="docs/the-big-press.jpg" width="48%"> <img src="docs/rubbing-device.jpg" width="48%">
