@@ -28,7 +28,7 @@ More photos of the hectographs, mimeographs and Print Gocco machines are in the 
 
 *Prints by Eygló Harðardóttir, made with the mimeographs.*
 
-*Printer Wonderland* at Harbinger Gallery was an in-gallery installation and publishing house that brought in local artists from Reykjavík to work with the printers. The archive was also presented at SLÁTURfest (2019).
+[*Printer Wonderland*](https://www.facebook.com/events/harbinger/printer-wonderland/312973769557712/) at Harbinger Gallery was an in-gallery installation and publishing house that brought in local artists from Reykjavík to work with the printers. The archive was also presented at SLÁTURfest (2019).
 
 ## In use: record covers
 
