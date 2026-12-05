@@ -69,7 +69,7 @@ Hand-made, one-of-a-kind CD and LP sleeves for Guðmundur Steinn Gunnarsson's *S
 
 <img src="docs/student-laser-cut-printer.jpg" width="80%">
 
-A laser-cut printer from *Open Source Portable Printers*, a student research project funded by the Student Innovation Fund (Nýsköpunarsjóður námsmanna) of RANNÍS, the Icelandic Centre for Research, in 2021 and directed by Sam Rees. Two students designed and built printers that can be recreated in makerspaces and fab labs.
+A laser-cut printer from *Open Source Portable Printers*, a student research project funded by the Student Innovation Fund (Nýsköpunarsjóður námsmanna) of RANNÍS, the Icelandic Centre for Research, in 2021 and led by Sam Rees. Two students designed and built printers that can be recreated in makerspaces and fab labs.
 
 ## Credits and licence
 
